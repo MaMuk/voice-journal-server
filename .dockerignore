@@ -1,0 +1,22 @@
+# Runtime volumes / large local artifacts
+data/
+models/
+
+# VCS and local metadata
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Dependency/build artifacts
+node_modules/
+apps/server/node_modules/
+apps/server/dist/
+
+# Editor/OS noise
+.DS_Store
+*.log
+
+# Helper docs not needed in image
+AGENT.TXT

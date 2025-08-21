@@ -1,0 +1,13 @@
+{
+  "name": "voice-journal",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/server"
+  ],
+  "scripts": {
+    "build": "npm run -w apps/server build",
+    "dev": "npm run -w apps/server dev",
+    "start": "npm run -w apps/server start"
+  }
+}
